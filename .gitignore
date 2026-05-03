@@ -1,0 +1,30 @@
+engine
+engine.debug
+
+# Generated/local input and output data
+inputs/
+outputs/
+*.in
+*.out
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Assignment/benchmark artifacts
+benchmarks/
+inputs.zip
+*.pdf
+
+# Compiler output
+*.o
+*.obj
+
+# Editor/OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
